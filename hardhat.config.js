@@ -13,7 +13,7 @@ module.exports = {
   networks: {
     hardhat: {
       forking: {
-        url: "https://bsc-dataseed1.binance.org/",
+        url: "https://bnb-mainnet.g.alchemy.com/v2/U2MqVeHqjbPwSA57mPXMg",
       },
     },
   },
